@@ -81,13 +81,14 @@ public abstract class Producto implements Nombrable {
   @Override
   public String toString() {
     String separator = System.lineSeparator();
-    return "Producto:"
+    return "Producto: "
         + getNombre()
         + separator
         + "Precio: "
         + getPrecio()
         + separator
         + "Categoría: "
-        + getCategoria().getNombre();
+        + getCategoria().getNombre()
+        + separator;
   }
 }

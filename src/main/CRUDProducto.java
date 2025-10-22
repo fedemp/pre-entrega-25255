@@ -46,21 +46,28 @@ public class CRUDProducto extends CRUDBase<Producto> {
           crear();
           break;
         case "l":
+          System.out.println("-- Listado de productos");
           listar();
+          System.out.println();
           break;
         case "i":
+          System.out.println("-- Información de productos");
           info();
           break;
         case "m":
+          System.out.println("-- Modificar producto");
           modificar();
           break;
         case "e":
+          System.out.println("-- Eliminar producto");
           eliminar();
           break;
         case "a":
+          System.out.println("-- Agregar stock");
           agregarStock();
           break;
         case "v":
+          System.out.println("-- Vender stock");
           venderStock();
           break;
         case "s":
@@ -188,7 +195,7 @@ public class CRUDProducto extends CRUDBase<Producto> {
     if (producto == null) {
       return;
     }
-    System.out.print(producto);
+    System.out.println(producto);
   }
 
   public void modificar() {
