@@ -188,7 +188,7 @@ public class CRUDProducto extends CRUDBase<Producto> {
     if (producto == null) {
       return;
     }
-    producto.mostrarDetalles();
+    System.out.print(producto);
   }
 
   public void modificar() {

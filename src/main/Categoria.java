@@ -29,7 +29,6 @@ public class Categoria implements Nombrable {
     return id;
   }
 
-  // Overloading! Usar un método "toggle" sería mejor, pero no tuve mejor idea.
   public void setHabilitada() {
     habilitada = !habilitada;
   }
@@ -40,5 +39,10 @@ public class Categoria implements Nombrable {
 
   public boolean getHabilitada() {
     return habilitada;
+  }
+
+  @Override
+  public String toString() {
+    return "Categoria: " + getNombre() + (getHabilitada() ? "" : " (deshabilitada)");
   }
 }

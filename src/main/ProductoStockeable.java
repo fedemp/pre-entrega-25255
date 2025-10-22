@@ -13,19 +13,21 @@ public class ProductoStockeable extends Producto implements ManejoStock {
   }
 
   @Override
-  public void mostrarDetalles() {
-    System.out.print("Producto: " + getNombre());
-    if (enOferta) {
-      System.out.print(" (en oferta!)");
-    }
-    System.out.println();
-    System.out.println("Precio: " + getPrecio());
-    System.out.println("Categoria: " + getCategoria().getNombre());
-    System.out.println("Stock: " + getStock());
-
-    if (getStock() <= 5) {
-      System.out.println("El stock es menor a 6. Reponer pronto!");
-    }
+  public String toString() {
+    String separator = System.lineSeparator();
+    return "Producto: "
+        + getNombre()
+        + separator
+        + (enOferta ? " (en oferta)" + separator : "")
+        + "Precio: "
+        + getPrecio()
+        + separator
+        + "Categoria: "
+        + getCategoria().getNombre()
+        + separator
+        + "Stock: "
+        + getStock()
+        + separator;
   }
 
   @Override

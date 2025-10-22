@@ -86,11 +86,7 @@ class CRUDCategoria extends CRUDBase<Categoria> {
   void listar(ArrayList<? extends Categoria> lista) {
     for (int i = 0; i < lista.size(); i++) {
       Categoria cat = lista.get(i);
-      System.out.print((i + 1) + ". " + cat.getNombre());
-      if (!cat.getHabilitada()) {
-        System.out.print(" (deshabilitada)");
-      }
-      System.out.println();
+      System.out.println((i + 1) + ". " + cat.toString());
     }
   }
 
@@ -104,8 +100,7 @@ class CRUDCategoria extends CRUDBase<Categoria> {
       return;
     }
 
-    System.out.println("Nombre de categoría: " + categoria.getNombre());
-    System.out.println("Categoría " + (categoria.getHabilitada() ? "habilitada" : "deshabilitada"));
+    System.out.println(categoria.toString());
     System.out.println("Productos: " + getProductosRelacionados.apply(categoria));
   }
 

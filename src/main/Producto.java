@@ -78,9 +78,16 @@ public abstract class Producto implements Nombrable {
     return precio * cantidad;
   }
 
-  public void mostrarDetalles() {
-    System.out.println("Producto: " + getNombre());
-    System.out.println("Precio: " + getPrecio());
-    System.out.println("Categoría: " + getCategoria().getNombre());
+  @Override
+  public String toString() {
+    String separator = System.lineSeparator();
+    return "Producto:"
+        + getNombre()
+        + separator
+        + "Precio: "
+        + getPrecio()
+        + separator
+        + "Categoría: "
+        + getCategoria().getNombre();
   }
 }
